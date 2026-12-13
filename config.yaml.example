@@ -1,0 +1,36 @@
+# Local configuration. Every profile uses the host agent. No API keys.
+
+models:
+  graph:
+    provider: host
+    model: host
+    max_context: 1000000
+  scout:
+    provider: host
+    model: host
+    max_context: 256000
+  strategist:
+    provider: host
+    model: host
+    max_context: 256000
+  lightweight:
+    provider: host
+    model: host
+  finalize:
+    provider: host
+    model: host
+  reporting:
+    provider: host
+    model: host
+
+context:
+  max_tokens: 256000
+  compression_threshold: 0.75
+
+timeouts:
+  request_seconds: 300
+
+retries:
+  max_attempts: 3
+  backoff_min_seconds: 1
+  backoff_max_seconds: 2
