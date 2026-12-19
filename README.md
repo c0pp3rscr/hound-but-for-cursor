@@ -2,6 +2,12 @@
 
 Hound maps and investigates a local repository. Ingest, the knowledge graph, and search stay on disk. Reasoning is done by the agent that loaded this skill. There is no model API and no API key.
 
+Clone the published repository and run from that checkout:
+
+```bash
+git clone https://origin.cursor.com/git/copper-screw/hound-but-for-cursor.git
+```
+
 ## Add the skill
 
 Open this repository in your agent host. Each host loads the same skill body:

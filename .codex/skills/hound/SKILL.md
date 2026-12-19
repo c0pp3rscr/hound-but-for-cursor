@@ -7,6 +7,16 @@ description: Audit a local repository with Hound's ingest, graph, and investigat
 
 Use this skill to map and investigate a repository on disk. Hound keeps ingest, the knowledge graph, and search local. You are the model. Hound will not call a provider.
 
+## Checkout
+
+Other chats do not have Hound in the workspace. Clone the published repo and run from that checkout:
+
+```bash
+git clone https://origin.cursor.com/git/copper-screw/hound-but-for-cursor.git
+```
+
+Run every Hound command from that checkout.
+
 ## Run
 
 1. From the Hound checkout, point it at the repository the user named. Do not set `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, or any other provider key. Model profiles use `"provider": "host"`.
