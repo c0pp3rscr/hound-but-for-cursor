@@ -12,7 +12,7 @@ Use this skill to map and investigate a repository on disk. Hound keeps ingest, 
 Other chats do not have Hound in the workspace. Clone the published repo and run from that checkout:
 
 ```bash
-git clone https://origin.cursor.com/git/copper-screw/hound-but-for-cursor.git
+git clone https://github.com/c0pp3rscr/hound-but-for-cursor.git
 ```
 
 Run every Hound command from that checkout.

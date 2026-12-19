@@ -5,7 +5,7 @@ Hound maps and investigates a local repository. Ingest, the knowledge graph, and
 Clone the published repository and run from that checkout:
 
 ```bash
-git clone https://origin.cursor.com/git/copper-screw/hound-but-for-cursor.git
+git clone https://github.com/c0pp3rscr/hound-but-for-cursor.git
 ```
 
 ## Add the skill
